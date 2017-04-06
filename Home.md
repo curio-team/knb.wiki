@@ -6,7 +6,7 @@ Knowledge Base is a project specifically tailored for students of the Applicatio
 A couple of things actually
 -    The "knowledge database" is a forum heavily inspired by [stackoverflow](http://www.stackoverflow.com)
 
-What we are trying to achieve is that they use their own community to give and take from during their journey of becoming developers. This way we stimulate collaboration, they can show active participation and we think we all benefit from this.
+What we are trying to achieve is that our students use their own community to give and take from during their journey of becoming developers. This way we stimulate collaboration, they can show active participation and we think we all benefit from this.
 
 -    The "knowledge database" is an addition to the gamification process that this Application- and Mediadevelopment course is undergoing. 
 
