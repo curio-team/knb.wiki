@@ -9,8 +9,8 @@ among a lot of other things:
 - [x] Adding comments
 - [x] Adding answers
 - [x] Accept answer
-- [ ] Add voting functionality
-- [ ] Add editing/removal functionality
+- [x] Add voting functionality
+- [x] Add editing/removal functionality
 - [ ] Mailing notifications
 - [ ] Locking/closing a question
 - [ ] Add github profile
