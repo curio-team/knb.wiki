@@ -5,7 +5,6 @@ Knowledge Base is a project specifically tailored for students of the Applicatio
 ## Main Features
 
 - [Points System](Points-system)
-- [Miscellaneous](Stuff-to-do)
 
 ## Well, what is it?
 A couple of things actually
