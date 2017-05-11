@@ -2,6 +2,11 @@
 
 Knowledge Base is a project specifically tailored for students of the Application- and Mediadevelopment course at ROC West Brabant, Radius College @ Breda, Netherlands
 
+## Main Features
+
+- [Points System](Points-system)
+- [Miscellaneous](Stuff-to-do)
+
 ## Well, what is it?
 A couple of things actually
 -    The "knowledge database" is a forum heavily inspired by [stackoverflow](http://www.stackoverflow.com)
